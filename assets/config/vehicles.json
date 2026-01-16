@@ -1,0 +1,154 @@
+{
+  "vehicle_classes": {
+    "rookie": {
+      "display_name": "Rookie",
+      "description": "Balanced and forgiving vehicles for beginners",
+      "speed_range": [50, 70],
+      "acceleration_range": [55, 75],
+      "handling_range": [60, 80],
+      "braking_range": [55, 70],
+      "durability_range": [65, 80],
+      "price_range": [10000, 50000],
+      "unlock_requirement": null
+    },
+    "sport": {
+      "display_name": "Sport",
+      "description": "Higher speed with reduced grip",
+      "speed_range": [65, 85],
+      "acceleration_range": [60, 80],
+      "handling_range": [50, 70],
+      "braking_range": [60, 75],
+      "durability_range": [50, 65],
+      "price_range": [50000, 150000],
+      "unlock_requirement": {"rep_level": 5}
+    },
+    "gt": {
+      "display_name": "GT",
+      "description": "Perfect balance of power and handling",
+      "speed_range": [70, 88],
+      "acceleration_range": [65, 82],
+      "handling_range": [65, 82],
+      "braking_range": [65, 80],
+      "durability_range": [55, 70],
+      "price_range": [150000, 400000],
+      "unlock_requirement": {"rep_level": 10}
+    },
+    "prototype": {
+      "display_name": "Prototype",
+      "description": "Extreme speed but fragile",
+      "speed_range": [85, 100],
+      "acceleration_range": [80, 95],
+      "handling_range": [70, 85],
+      "braking_range": [75, 90],
+      "durability_range": [30, 50],
+      "price_range": [500000, 1500000],
+      "unlock_requirement": {"rep_level": 20}
+    },
+    "vintage": {
+      "display_name": "Vintage",
+      "description": "Classic racers with unique handling",
+      "speed_range": [55, 75],
+      "acceleration_range": [50, 70],
+      "handling_range": [55, 75],
+      "braking_range": [45, 65],
+      "durability_range": [70, 85],
+      "price_range": [75000, 250000],
+      "unlock_requirement": {"rep_level": 15}
+    },
+    "electric": {
+      "display_name": "Electric",
+      "description": "Instant torque with silent power",
+      "speed_range": [75, 92],
+      "acceleration_range": [85, 98],
+      "handling_range": [60, 78],
+      "braking_range": [70, 85],
+      "durability_range": [55, 70],
+      "price_range": [300000, 800000],
+      "unlock_requirement": {"rep_level": 25}
+    }
+  },
+  "starter_vehicles": [
+    {
+      "id": "rookie_sprint",
+      "name": "Sprint R1",
+      "class": "rookie",
+      "stats": {
+        "speed": 62,
+        "acceleration": 68,
+        "handling": 72,
+        "braking": 65,
+        "durability": 75
+      },
+      "color_primary": "#E53935",
+      "color_secondary": "#FFFFFF"
+    }
+  ],
+  "upgrade_components": {
+    "engine": {
+      "display_name": "Engine",
+      "affects": ["speed", "acceleration"],
+      "tiers": {
+        "stock": {"multiplier": 1.0, "cost": 0},
+        "stage1": {"multiplier": 1.08, "cost": 5000},
+        "stage2": {"multiplier": 1.15, "cost": 15000},
+        "stage3": {"multiplier": 1.22, "cost": 35000},
+        "stage4": {"multiplier": 1.30, "cost": 75000},
+        "race": {"multiplier": 1.40, "cost": 150000}
+      }
+    },
+    "transmission": {
+      "display_name": "Transmission",
+      "affects": ["acceleration", "speed"],
+      "tiers": {
+        "stock": {"multiplier": 1.0, "cost": 0},
+        "sport": {"multiplier": 1.10, "cost": 8000},
+        "race": {"multiplier": 1.20, "cost": 40000}
+      }
+    },
+    "suspension": {
+      "display_name": "Suspension",
+      "affects": ["handling", "durability"],
+      "tiers": {
+        "stock": {"multiplier": 1.0, "cost": 0},
+        "sport": {"multiplier": 1.12, "cost": 6000},
+        "race": {"multiplier": 1.25, "cost": 30000}
+      }
+    },
+    "brakes": {
+      "display_name": "Brakes",
+      "affects": ["braking", "handling"],
+      "tiers": {
+        "stock": {"multiplier": 1.0, "cost": 0},
+        "performance": {"multiplier": 1.15, "cost": 4000},
+        "carbon": {"multiplier": 1.30, "cost": 25000}
+      }
+    },
+    "aero": {
+      "display_name": "Aero Kit",
+      "affects": ["speed", "handling"],
+      "tiers": {
+        "none": {"multiplier": 1.0, "cost": 0},
+        "front": {"multiplier": 1.05, "cost": 10000},
+        "full": {"multiplier": 1.12, "cost": 45000}
+      }
+    },
+    "tires": {
+      "display_name": "Tires",
+      "affects": ["handling", "braking"],
+      "tiers": {
+        "street": {"multiplier": 1.0, "cost": 0},
+        "sport": {"multiplier": 1.12, "cost": 3000},
+        "slick": {"multiplier": 1.25, "cost": 15000}
+      }
+    },
+    "nitro": {
+      "display_name": "Nitro System",
+      "affects": ["nitro_power", "nitro_duration"],
+      "tiers": {
+        "basic": {"multiplier": 1.0, "cost": 0},
+        "enhanced": {"multiplier": 1.20, "cost": 12000},
+        "pro": {"multiplier": 1.45, "cost": 50000}
+      }
+    }
+  }
+}

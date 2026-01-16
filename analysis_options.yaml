@@ -1,0 +1,16 @@
+# Analysis options for RACER - Racing Game
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Allow web libraries in this web-focused project
+    avoid_web_libraries_in_flutter: ignore
+  language:
+    strict-casts: false
+
+linter:
+  rules:
+    # Allow print for debugging (will be removed in production)
+    avoid_print: false
+    # Allow underscore prefixes for unused parameters
+    no_leading_underscores_for_local_identifiers: false

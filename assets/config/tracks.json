@@ -1,0 +1,105 @@
+{
+  "tracks": [
+    {
+      "id": "silverstone_sprint",
+      "name": "Silverstone Sprint",
+      "description": "A fast technical circuit with flowing corners",
+      "environment": "european",
+      "length_km": 3.2,
+      "turns": 12,
+      "difficulty": 2,
+      "laps_default": 3,
+      "unlock_requirement": null,
+      "checkpoints": [
+        {"position": [0, 0, 50], "width": 20},
+        {"position": [100, 0, 100], "width": 20},
+        {"position": [200, 0, 50], "width": 20},
+        {"position": [250, 0, -50], "width": 20},
+        {"position": [200, 0, -150], "width": 20},
+        {"position": [100, 0, -200], "width": 20},
+        {"position": [0, 0, -150], "width": 20},
+        {"position": [-50, 0, -50], "width": 20}
+      ],
+      "start_grid": [
+        {"position": [0, 0, 0], "rotation": 0},
+        {"position": [-3, 0, -5], "rotation": 0},
+        {"position": [3, 0, -10], "rotation": 0},
+        {"position": [-3, 0, -15], "rotation": 0},
+        {"position": [3, 0, -20], "rotation": 0},
+        {"position": [-3, 0, -25], "rotation": 0}
+      ],
+      "weather_options": ["clear", "cloudy", "light_rain"],
+      "time_options": ["day", "sunset"]
+    },
+    {
+      "id": "monaco_street",
+      "name": "Monaco Streets",
+      "description": "Tight street circuit through the glamorous city",
+      "environment": "monaco",
+      "length_km": 2.8,
+      "turns": 16,
+      "difficulty": 4,
+      "laps_default": 4,
+      "unlock_requirement": {"season": 1},
+      "weather_options": ["clear", "cloudy"],
+      "time_options": ["day", "night"]
+    },
+    {
+      "id": "neon_city",
+      "name": "Neon City",
+      "description": "Futuristic night circuit with neon-lit streets",
+      "environment": "futuristic",
+      "length_km": 4.1,
+      "turns": 14,
+      "difficulty": 3,
+      "laps_default": 3,
+      "unlock_requirement": {"rep_level": 8},
+      "weather_options": ["clear", "rain"],
+      "time_options": ["night"]
+    },
+    {
+      "id": "desert_run",
+      "name": "Desert Run",
+      "description": "High-speed desert circuit with long straights",
+      "environment": "desert",
+      "length_km": 5.5,
+      "turns": 8,
+      "difficulty": 2,
+      "laps_default": 2,
+      "unlock_requirement": {"rep_level": 5},
+      "weather_options": ["clear", "sandstorm"],
+      "time_options": ["day", "sunset"]
+    }
+  ],
+  "environments": {
+    "european": {
+      "skybox": "european_day",
+      "ground_texture": "asphalt_european",
+      "ambient_color": [0.4, 0.45, 0.5],
+      "sun_color": [1.0, 0.95, 0.85],
+      "fog_density": 0.001
+    },
+    "monaco": {
+      "skybox": "monaco_coastal",
+      "ground_texture": "asphalt_street",
+      "ambient_color": [0.45, 0.5, 0.55],
+      "sun_color": [1.0, 0.98, 0.9],
+      "fog_density": 0.0005
+    },
+    "futuristic": {
+      "skybox": "neon_night",
+      "ground_texture": "asphalt_neon",
+      "ambient_color": [0.1, 0.1, 0.2],
+      "sun_color": [0.3, 0.3, 0.5],
+      "fog_density": 0.002,
+      "neon_glow": true
+    },
+    "desert": {
+      "skybox": "desert_day",
+      "ground_texture": "asphalt_desert",
+      "ambient_color": [0.6, 0.55, 0.45],
+      "sun_color": [1.0, 0.9, 0.7],
+      "fog_density": 0.0008
+    }
+  }
+}

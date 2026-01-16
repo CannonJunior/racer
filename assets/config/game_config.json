@@ -1,0 +1,48 @@
+{
+  "game": {
+    "title": "RACER",
+    "version": "0.1.0",
+    "target_fps": 60,
+    "server_port": 8118
+  },
+  "physics": {
+    "gravity": 9.81,
+    "air_resistance": 0.02,
+    "rolling_friction": 0.015,
+    "max_velocity": 350,
+    "acceleration_base": 45,
+    "braking_force": 80,
+    "steering_sensitivity": 2.5,
+    "drift_threshold": 0.7,
+    "drift_friction_multiplier": 0.6
+  },
+  "camera": {
+    "fov_min": 60,
+    "fov_max": 90,
+    "fov_speed_factor": 0.1,
+    "chase_distance": 8.0,
+    "chase_height": 3.0,
+    "chase_smoothing": 0.1,
+    "hood_offset_y": 1.2,
+    "hood_offset_z": 0.5
+  },
+  "race": {
+    "countdown_seconds": 3,
+    "lap_count_default": 3,
+    "position_update_interval_ms": 100,
+    "checkpoint_tolerance": 5.0
+  },
+  "nitro": {
+    "max_charge": 100,
+    "consumption_rate": 25,
+    "recharge_rate": 5,
+    "speed_multiplier": 1.5,
+    "duration_max_seconds": 4
+  },
+  "visual_effects": {
+    "motion_blur_intensity": 0.3,
+    "speed_lines_threshold": 150,
+    "screen_shake_intensity": 0.02,
+    "particle_density": 1.0
+  }
+}

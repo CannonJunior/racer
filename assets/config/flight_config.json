@@ -1,0 +1,90 @@
+{
+  "flightPhysics": {
+    "maxThrust": 500.0,
+    "thrustAcceleration": 200.0,
+    "dragCoefficient": 0.02,
+    "liftCoefficient": 0.5,
+    "pitchRate": 60.0,
+    "yawRate": 45.0,
+    "rollRate": 90.0,
+    "maxPitch": 60.0,
+    "maxRoll": 70.0,
+    "autoLevel": 0.3,
+    "minAltitude": 5.0
+  },
+  "nitro": {
+    "multiplier": 1.8,
+    "capacity": 100.0,
+    "drainRate": 25.0,
+    "rechargeRate": 10.0
+  },
+  "camera": {
+    "followDistance": 12.0,
+    "followHeight": 4.0,
+    "followLag": 0.08,
+    "baseFov": 70.0,
+    "maxFov": 110.0
+  },
+  "aircraft": {
+    "classes": [
+      {
+        "id": "racer_jet_mk1",
+        "name": "Racer Jet MK1",
+        "description": "A balanced racer-fighter hybrid with good speed and handling",
+        "stats": {
+          "speed": 70,
+          "handling": 75,
+          "acceleration": 80,
+          "braking": 65
+        },
+        "colors": {
+          "primary": "#E53935",
+          "secondary": "#333333"
+        }
+      },
+      {
+        "id": "interceptor_x2",
+        "name": "Interceptor X2",
+        "description": "High speed craft with reduced maneuverability",
+        "stats": {
+          "speed": 95,
+          "handling": 55,
+          "acceleration": 70,
+          "braking": 50
+        },
+        "colors": {
+          "primary": "#1E88E5",
+          "secondary": "#212121"
+        }
+      },
+      {
+        "id": "nimbus_drift",
+        "name": "Nimbus Drift",
+        "description": "Highly maneuverable but slower top speed",
+        "stats": {
+          "speed": 60,
+          "handling": 95,
+          "acceleration": 85,
+          "braking": 90
+        },
+        "colors": {
+          "primary": "#43A047",
+          "secondary": "#2E7D32"
+        }
+      }
+    ]
+  },
+  "world": {
+    "groundSize": 2000,
+    "checkpointCount": 8,
+    "courseRadius": 400,
+    "courseHeight": 50,
+    "fogDensity": 0.002,
+    "fogColor": [0.1, 0.1, 0.15],
+    "skyColors": {
+      "top": [0.05, 0.05, 0.15],
+      "horizon": [0.2, 0.1, 0.3]
+    },
+    "lightPosition": [50, 100, 50]
+  }
+}

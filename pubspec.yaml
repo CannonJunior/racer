@@ -1,0 +1,30 @@
+name: racer
+description: "RACER - Arcade-style Grand Prix Racing RPG with strategic management and social features"
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 3D Math library for transforms and physics
+  vector_math: ^2.1.4
+
+  # Material icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/config/
+    - assets/shaders/
